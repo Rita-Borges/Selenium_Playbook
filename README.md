@@ -4533,5 +4533,5 @@ This playbook covers comprehensive Selenium with C# automation:
 
 ---
 
-*Document created for professional reference.*
+*Document created for reference.*
 * Rita Borges 🐰 *
